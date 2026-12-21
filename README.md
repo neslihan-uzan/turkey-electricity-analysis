@@ -1,6 +1,6 @@
 # Türkiye Elektrik Görünümü | 2015–2025 ve 2026
 
-**Neslihan Elif Uzan** · Bağımsız veri analizi · 21 Aralık 2026
+**Neslihan Uzan** · Bağımsız Veri Analizi · 21 Aralık 2026
 
 Türkiye elektrik talebi, üretim karması, sektörlere göre net tüketim, kurulu güç ve elektrik sektörü emisyonlarının Python ile analiz edildiği çalışma. 2026 karşılaştırması yalnızca **Ocak–Ekim** dönemini kapsar.
 
@@ -36,7 +36,15 @@ Ham veri klasörünün içinde şunlar bulunmalıdır:
 
 Ham dosyalar bu depoya eklenmemiştir. Sektör tablosu `data/` içinde ayrıca yer alır. [Veri ve sürüm bilgileri](data/README.md) sayfasına bakılabilir. Aynı arşiv verileriyle çalıştırıldığında rapordaki değerler yeniden elde edilir; farklı dosya sürümlerinde kod uyarı verir.
 
-Notebook ile ilerlemek için ayrıca `python -m pip install jupyterlab` çalıştırılabilir. Notebook'un ilk kod hücresinde `RAW` yolunu kendi ham veri klasörüne göre değiştirin. Önceden oluşturulmuş çıktılar, ham dosyalar olmadan da `outputs/` üzerinden incelenebilir.
+Notebook ile ilerlemek için proje klasöründe aşağıdaki komutları çalıştırın. Ham veri klasörünü `ENERGY_RAW_DATA` ortam değişkeniyle belirtin; bu değişken tanımlı değilse `data/raw` kullanılır.
+
+```bash
+python -m pip install jupyterlab
+export ENERGY_RAW_DATA="/ham/verilerin/klasoru"
+jupyter lab analysis.ipynb
+```
+
+Önceden oluşturulmuş çıktılar, ham dosyalar olmadan da `outputs/` üzerinden incelenebilir.
 
 ## Analiz ve çıktı eşleştirmesi
 

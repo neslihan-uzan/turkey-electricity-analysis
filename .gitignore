@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+raw_data/
+data/raw/
+*.xlsx
+*.xls
+release_generation_*.csv
